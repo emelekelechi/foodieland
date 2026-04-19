@@ -1,0 +1,1147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: #333;
+}
+
+/* My Nav Style */
+.mynav{
+  width: 100%;
+	height: 69px;
+	background-color: white;
+  box-shadow: 0 1px 2px 0 grey;
+	position: fixed;
+	top: 0px;
+	z-index: 1;
+}
+.mynav .nav_image p{
+	position: absolute;
+  font-weight: bolder;
+	left: 3%;
+  font-family: arial;
+	top: 23px;
+	height: 30px;
+}
+.mynav .nav_link{
+  list-style-type: none;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	position: absolute;
+	left: 30%;
+}
+.mynav .nav_link li{
+  color: red;
+	font-weight: bold;
+	padding: 25px 20px;
+  text-decoration: none;
+  font-size: 14px;
+	float: left;
+}
+.mynav .nav_link li a{
+  color: black;
+  text-decoration: none;
+  padding: 100% 8px;
+}
+.mynav .nav_link li a:hover{
+  background-color: black;
+	color: white;
+}
+ /* my section style */
+#myFirstSection{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+}
+#myFirstSection #section_image{
+  width: 80%;
+  height: 500px;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+  margin-top: 50px;
+  cursor: pointer;
+}
+.mysection2{
+  position: relative;
+  margin-top: 50px;
+}
+.mysection2 .section_heading{
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  font-size: 2rem;
+  color: black;
+}
+.mysection2 .section_button{
+  position: absolute;
+  top: 70%;
+  right: 0%;
+  transform: translate(-50%, -50%);
+  padding: 10px 20px;
+  background-color: rgb(152, 216, 189);
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.5rem;
+}
+.mysection2 .section_button:hover{
+  background-color: rgb(7, 145, 64);
+  color: white;
+}
+.mysection3{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 100px;
+  margin-left: 0px;
+  flex-wrap:wrap
+}
+.mysection3 .card{
+  width: 170px;
+  height: 200px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+}
+.mysection3 .card:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.mysection4{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 100px;
+  color: black;
+  text-align: center;
+}
+.mysection4 p{
+  width: 50%;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.myrecipe{
+  width: 100%;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 7px;
+  gap: 35px;
+  margin-top: 20px;
+}
+.myrecipe .cardin{
+  width: 30%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+ 
+}
+.myrecipe .cardin img{
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.myrecipe .cardin:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.waiter{
+  width: 90%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 50px;
+  margin-left: 5%;
+  flex-wrap: wrap;
+}
+.waiter .myDoc{
+  width: 45%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+}
+.waiter .myDoc img{
+  max-width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.waiter .myDoc img:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+.waiter .myDoc h2{
+  color: black;
+  font-size: 1.5rem;
+  text-align: left;
+  margin-left: 0px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.waiter .myDoc p{
+  color: rgb(90, 82, 82);
+  font-size: 12px;
+  text-align: left;
+  margin-left: 0px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.waiter .myDoc button{
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+.waiter .myDoc button:hover{
+  background-color: green;
+  color: black;
+}
+.mainPost{
+  background-color: #E7F9FD;
+  background-image: linear-gradient(0deg, #E7F9FD 0%, white);
+  width: 100%;
+  height: auto;
+}
+.mainPost h1{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 100px;
+  color: black;
+  text-align: center;
+}
+.mainPost p{
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 7px;
+  color:#7c7676;
+}
+.mainPost .mainPostContainer img{
+  width: 20%;
+  height: 350px;
+  background-color: white;
+  display: inline;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.2rem;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  margin-left: 50px;
+}
+.mainPost .mainPostContainer img:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease; 
+}
+.mainPost .mainPostContainer button{
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem; 
+  margin-top: 50px;
+  margin-left: 45%;
+  margin-bottom: 50px;
+}
+.mainPost .mainPostContainer button:hover{
+  background-color: green;
+  color: black; 
+}
+.textSection{
+  width: 90%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 70px;
+  margin-left: 2%;
+  flex-wrap: wrap;
+}
+.textSection .myDoc{
+  width: 45%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+
+}
+.textSection .myDoc p{
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 7px;
+  margin-left: 16px;
+  color:#7c7676;
+}
+.textSection .myDoc h2{
+  margin-left: 40px;
+}
+
+
+.myrecipe2{
+  width: 100%;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 7px;
+  gap: 35px;
+  margin-top: 60px;
+}
+.myrecipe2 .cardin2{
+  width: 20%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+ 
+}
+.myrecipe2 .cardin2 img{
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.myrecipe2 .cardin2:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.myAside{
+  width: 90%;
+  height: 300px;
+  background-color: #E7F9FD;
+  margin: 5%;
+  border-radius: 20px;
+  display: inline block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.myAside h1{
+  color: black;
+  padding-top: 50px;
+}
+.myAside p{
+  color: rgb(90, 82, 82);
+  font-size: 12px;
+  text-align: center;
+  margin-top: 7px;
+  line-height: 1.8;
+}
+.myAside .input-container {
+  position: relative;
+  width: 100%;
+  max-width: 300px; /* Optional: Adjust based on your design */
+  left: 38%;
+  margin-top: 20px;
+}
+
+#textInput {
+  width: 100%;
+  padding-right: 40px; /* Leave space for the clear button */
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: none;
+}
+
+#clearButton {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  z-index: 1;
+  border-radius: 4px;
+}
+
+#clearButton:hover {
+  background-color: #ff0000;
+}
+
+.myAside .asideImage{
+  width: 100%;
+  height: auto;
+  margin-top: 20px;
+  position: relative;
+}
+.myAside .asideImage img:nth-child(1){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: 65%;
+  margin-top: -8%;
+  
+}
+.myAside .asideImage img:nth-child(2){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: -1%;
+  margin-top: -6%;
+}
+.myAside .asideImage img:nth-child(3){
+  border-radius: 2.5rem;
+  position: absolute;
+  right: -1%;
+  margin-top: -2%;
+}
+
+.footer1{
+  width: 95%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 70px;
+  margin-left: 2%;
+  flex-wrap: wrap;
+}
+.footer1 .myfooter1{
+  width: 45%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+
+}
+.footer1 .myfooter1 h2{
+  margin-left: 16px;
+  color: black;
+}
+.footer1 .myfooter1 p{
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 7px;
+  margin-left: 20px;
+  color:#7c7676;
+}
+.footer1 .myfooter1 span{
+  color: black;
+  font-weight: bold;
+  margin-left: 20px;
+  float: right;
+  margin-right: 0px;
+  font-size: 13px;
+}
+.footer2{
+  width: 95%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: black;
+}
+.footer2 .footerContainer{
+  width: 45%;
+  background-color: white;
+  display: inline;
+  justify-content: flex-end;
+  align-items: center;
+  border-radius: 1.5rem;
+}
+.footer2 .footerContainer p{
+  color: black;
+  margin-right: 0px;
+
+}
+#hamburger{
+  display: none;
+}
+
+
+/* Responsive web design For small Desktop Devices*/
+@media (max-width: 1135px){
+ .mynav{
+  width: 100%;
+	height: 69px;
+	background-color: white;
+  box-shadow: 0 1px 2px 0 grey;
+	position: fixed;
+	top: 0px;
+	z-index: 1;
+}
+.mynav .nav_image p{
+	position: absolute;
+  font-weight: bold;
+	left: 3%;
+  font-family: arial;
+	top: 23px;
+	height: 30px;
+}
+.mynav .nav_link{
+  list-style-type: none;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	position: absolute;
+	left: 20%;
+}
+.mynav .nav_link li{
+  color: red;
+	font-weight: bold;
+	padding: 25px 20px;
+  text-decoration: none;
+  font-size: 14px;
+	float: left;
+}
+.mynav .nav_link li a{
+  color: black;
+  text-decoration: none;
+  padding: 100% 8px;
+}
+.mynav .nav_link li a:hover{
+  background-color: black;
+	color: white;
+} 
+}
+
+/* Responsive For Tablet Devices*/
+@media (min-width: 768px) and (max-width: 1000px) {
+  .mynav .nav_image p{
+	position: absolute;
+  font-weight: bold;
+	left: 1.5%;
+  font-family: arial;
+	top: 23px;
+	height: 30px;
+}
+.mynav .nav_link{
+  list-style-type: none;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	position: absolute;
+	left: 30%;
+}
+.mynav .nav_link li{
+  color: red;
+	font-weight: bold;
+	padding: 25px 20px;
+  text-decoration: none;
+  font-size: 12px;
+	float: left;
+}
+.mynav .nav_link li a{
+  color: black;
+  text-decoration: none;
+  padding: 100% 8px;
+}
+.list_search{
+  display: none;
+}
+#myFirstSection{
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 40px;
+}
+#myFirstSection #section_image{
+  width: 90%;
+  height: 400px;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+  margin-top: 50px;
+  cursor: pointer;
+}
+.mysection2 .section_heading{
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  color: black;
+}
+.mysection2 .section_button{
+  position: absolute;
+  top: 70%;
+  right: 0%;
+  transform: translate(-50%, -50%);
+  padding: 8px 16px;
+  background-color: rgb(152, 216, 189);
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem;
+}
+.mysection4 p{
+  width: 50%;
+  font-size: 12px;
+  line-height: 1.3;
+  color: #333;
+}
+.mainPost .mainPostContainer img{
+  width: 20%;
+  height: 300px;
+  background-color: white;
+  display: inline;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.2rem;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  margin-left: 30px;
+}
+.textSection{
+  width: 90%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 70px;
+  margin-left: 2%;
+  flex-wrap: wrap;
+}
+.textSection .myDoc{
+  width: 40%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+
+}
+.myAside .input-container {
+  position: relative;
+  width: 100%;
+  max-width: 300px; /* Optional: Adjust based on your design */
+  left: 30%;
+  margin-top: 20px;
+}
+.myAside .asideImage img:nth-child(1){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: 70%;
+  margin-top: -10%;
+  
+}
+.myAside .asideImage img:nth-child(2){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: -1%;
+  margin-top: -10%;
+}
+.myAside .asideImage img:nth-child(3){
+  border-radius: 2.5rem;
+  position: absolute;
+  right: -1%;
+  margin-top: -3%;
+}
+.footer2 .footerContainer p{
+  color: black;
+  margin-right: 0px;
+  font-size: 12px;
+
+}
+}
+
+
+/* Design of Phone Size */
+@media (max-width: 767px){
+ .mynav .nav_link{
+  list-style-type: none;
+	padding: 0;
+	margin: 0;
+	overflow: hidden;
+	position: absolute;
+	left: 30%;
+  display: none;
+} 
+#hamburger{
+  display: block;
+  float: right;
+  margin-right: 10px;
+  margin-top: 20px;
+}
+#myFirstSection{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 60px;
+}
+#myFirstSection #section_image{
+  max-width: 100%;
+  height: 300px;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 grey;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  margin-top: 50px;
+  cursor: pointer;
+}
+.mysection2 .section_heading{
+  position: absolute;
+  top: 50%;
+  left: 12%;
+  transform: translate(-50%, -50%);
+  font-size: 16px;
+  color: black;
+}
+.mysection2 .section_button{
+  position: absolute;
+  top: 70%;
+  right: 0%;
+  transform: translate(-50%, -50%);
+  padding: 8px 8px;
+  background-color: rgb(152, 216, 189);
+  color: black;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  font-size: 12px;
+}
+.mysection3{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 100px;
+  margin-left: 0px;
+  flex-wrap:wrap
+}
+.mysection3 .card{
+  width: 45%;
+  height: 200px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 2rem;
+}
+.mysection3 .card:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+.mysection4 p{
+  width: 50%;
+  font-size: 11px;
+  line-height: 1.5;
+  color: #333;
+}
+.mysection4 h1{
+  font-size: 19px;
+}
+.myrecipe{
+  width: 100%;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 7px;
+  gap: 35px;
+  margin-top: 20px;
+}
+.myrecipe .cardin{
+  width: 96%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  margin: 2%;
+ 
+}
+.myrecipe .cardin img{
+  width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.waiter{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin-top: 50px;
+  margin-left: 5%;
+  flex-wrap: wrap;
+}
+.waiter .myDoc{
+  width: 96%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+  margin: 2%;
+}
+.waiter .myDoc img{
+  max-width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.waiter .myDoc img:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+.waiter .myDoc h2{
+  color: black;
+  font-size: 1.5rem;
+  text-align: center;
+  margin-left: 0px;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+.waiter .myDoc p{
+  color: rgb(90, 82, 82);
+  font-size: 12px;
+  text-align: center;
+  margin-left: 0px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+.waiter .myDoc button{
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem;
+  margin-left: 35%;
+}
+.waiter .myDoc button:hover{
+  background-color: green;
+  color: black;
+}
+.mainPost{
+  background-color: #E7F9FD;
+  background-image: linear-gradient(0deg, #E7F9FD 0%, white);
+  width: 100%;
+  height: auto;
+}
+.mainPost h1{
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 100px;
+  color: black;
+  text-align: center;
+  font-size: 19px;
+}
+.mainPost p{
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+  margin-top: 7px;
+  color:#7c7676;
+  margin-left: 5px;
+}
+.mainPost .mainPostContainer img{
+  width: 84%;
+  height: 350px;
+  background-color: white;
+  display: inline;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.2rem;
+  flex-wrap: wrap;
+  margin-top: 50px;
+  margin-left: 8%;
+}
+.mainPost .mainPostContainer img:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease; 
+}
+.mainPost .mainPostContainer button{
+  padding: 10px 20px;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  border-radius: 0.4rem; 
+  margin-top: 50px;
+  margin-left: 35%;
+  margin-bottom: 50px;
+}
+.mainPost .mainPostContainer button:hover{
+  background-color: green;
+  color: black; 
+}
+
+
+.textSection{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 70px;
+  flex-wrap: wrap;
+}
+.textSection .myDoc{
+  width: 90%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+  margin-left: 5%;
+  text-align: center;
+
+}
+.textSection .myDoc p{
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: -17px;
+  text-align: center;
+  color:#7c7676;
+}
+.textSection .myDoc h2{
+  margin-bottom: 0px;
+}
+
+
+.myrecipe2{
+  width: 100%;
+	height: auto;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-wrap: wrap;
+	padding: 7px;
+  gap: 35px;
+  margin-top: 60px;
+}
+.myrecipe2 .cardin2{
+  width: 90%;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+ 
+}
+.myrecipe2 .cardin2 img{
+  max-width: 100%;
+  height: auto;
+  border-radius: 1.5rem;
+}
+.myrecipe2 .cardin2:hover{
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}
+
+.myAside{
+  width: 90%;
+  height: 300px;
+  background-color: #E7F9FD;
+  margin: 5%;
+  border-radius: 20px;
+  display: inline block;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.myAside h1{
+  color: black;
+  padding-top: 70px;
+  font-size: 22px;
+}
+.myAside p{
+  color: rgb(90, 82, 82);
+  font-size: 13px;
+  text-align: center;
+  margin-top: 7px;
+  line-height: 1.9;
+}
+.myAside .input-container {
+  position: relative;
+  width: 100%;
+  max-width: 250px; /* Optional: Adjust based on your design */
+  left: 17%;
+  margin-top: 20px;
+}
+
+#textInput {
+  width: 100%;
+  padding-right: 10px; /* Leave space for the clear button */
+  padding: 15px;
+  box-sizing: border-box;
+  border-radius: 5px;
+  border: none;
+}
+
+#clearButton {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 5px 10px;
+  z-index: 1;
+  border-radius: 4px;
+}
+
+#clearButton:hover {
+  background-color: #ff0000;
+}
+
+.myAside .asideImage{
+  display: none;
+}
+.myAside .asideImage img:nth-child(1){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: 65%;
+  margin-top: -8%;
+  
+}
+.myAside .asideImage img:nth-child(2){
+  border-radius: 2.5rem;
+  position: absolute;
+  left: -1%;
+  margin-top: -6%;
+}
+.myAside .asideImage img:nth-child(3){
+  border-radius: 2.5rem;
+  position: absolute;
+  right: -1%;
+  margin-top: -2%;
+}
+
+.footer1{
+  width: 95%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+  margin-top: 50px;
+  margin-left: 2%;
+  flex-wrap: wrap;
+}
+.footer1 .myfooter1{
+  width: 90%;
+  background-color: white;
+  display: inline;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1.5rem;
+  flex-wrap: wrap;
+
+}
+.footer1 .myfooter1 h2{
+  margin-left: 16px;
+  color: black;
+  text-align: center;
+}
+.footer1 .myfooter1 p{
+  font-size: 12px;
+  line-height: 1.8;
+  margin-left: 20px;
+  color:#7c7676;
+  text-align: center;
+}
+.footer1 .myfooter1 span{
+ display: none;
+}
+.footer2{
+  width: 100%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  color: black;
+}
+.footer2 .footerContainer{
+  width: 90%;
+  background-color: white;
+  display: inline;
+  justify-content: flex-end;
+  align-items: center;
+  border-radius: 1.5rem;
+}
+.footer2 .footerContainer p{
+  color: black;
+  margin-right: 0px;
+
+}
+}
+
+
